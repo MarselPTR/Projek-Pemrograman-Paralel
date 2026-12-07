@@ -1,0 +1,112 @@
+{
+ "lingkungan": {
+  "python": "3.14.3",
+  "sistem": "Windows-11-10.0.26200-SP0",
+  "cpu_logis": 16,
+  "waktu_uji": "2026-12-07 14:17:07.020",
+  "jumlah_target": 42,
+  "timeout": 3.0,
+  "ulangan": 3,
+  "chunksize": 1,
+  "ringkasan_status": {
+   "OPEN": 24,
+   "CLOSED": 6,
+   "TIMEOUT": 6,
+   "ERROR": 6
+  }
+ },
+ "ts_ms": 32821.75,
+ "total_kerja_ms": 32829.1,
+ "terpanjang_ms": 3014.7,
+ "konsisten": true,
+ "baris": [
+  {
+   "mode": "sequential",
+   "worker": 1,
+   "processes": 1,
+   "waktu_ms": 32821.75,
+   "waktu_stdev_ms": 18.38,
+   "speedup": 1.0,
+   "efficiency": 1.0,
+   "rtt_ms": 32822.79,
+   "overhead_jaringan_ms": 1.04,
+   "serialisasi_ms": 0.315,
+   "byte_kirim": 3542,
+   "byte_terima": 7888,
+   "waktu_semua_ulangan_ms": [
+    32833.13,
+    32831.58,
+    32800.54
+   ],
+   "beban_per_proses_ms": [
+    32797.3
+   ],
+   "rasio_ketidakseimbangan": 1.0,
+   "batas_bawah_ms": 32829.1,
+   "makespan_terbaik_ms": 32829.1,
+   "speedup_maks_tugas_utuh": 1.0
+  },
+  {
+   "mode": "parallel",
+   "worker": 1,
+   "processes": 2,
+   "waktu_ms": 16829.74,
+   "waktu_stdev_ms": 43.03,
+   "speedup": 1.95,
+   "efficiency": 0.9751,
+   "rtt_ms": 16830.74,
+   "overhead_jaringan_ms": 1.0,
+   "serialisasi_ms": 0.249,
+   "byte_kirim": 3542,
+   "byte_terima": 7878,
+   "waktu_semua_ulangan_ms": [
+    16785.74,
+    16831.75,
+    16871.72
+   ],
+   "startup_pool_ms": 276.31,
+   "waktu_pool_baru_ms": 17062.18,
+   "speedup_pool_baru": 1.924,
+   "beban_per_proses_ms": [
+    16036.9,
+    16862.8
+   ],
+   "rasio_ketidakseimbangan": 1.025,
+   "batas_bawah_ms": 16414.5,
+   "makespan_terbaik_ms": 16414.7,
+   "speedup_maks_tugas_utuh": 2.0
+  },
+  {
+   "mode": "parallel",
+   "worker": 1,
+   "processes": 4,
+   "waktu_ms": 8713.21,
+   "waktu_stdev_ms": 4.96,
+   "speedup": 3.767,
+   "efficiency": 0.9417,
+   "rtt_ms": 8714.24,
+   "overhead_jaringan_ms": 1.03,
+   "serialisasi_ms": 0.263,
+   "byte_kirim": 3542,
+   "byte_terima": 7855,
+   "waktu_semua_ulangan_ms": [
+    8718.86,
+    8709.61,
+    8711.15
+   ],
+   "startup_pool_ms": 272.46,
+   "waktu_pool_baru_ms": 8964.91,
+   "speedup_pool_baru": 3.661,
+   "beban_per_proses_ms": [
+    7572.5,
+    8024.2,
+    8577.3,
+    8707.0
+   ],
+   "rasio_ketidakseimbangan": 1.059,
+   "batas_bawah_ms": 8207.3,
+   "makespan_terbaik_ms": 8212.8,
+   "speedup_maks_tugas_utuh": 3.996
+  }
+ ]
+}
